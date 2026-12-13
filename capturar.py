@@ -28,7 +28,7 @@ from pathlib import Path
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent
-PAISES = ["FR", "NL", "CH", "FI", "US"]
+PAISES = ["FR", "NL", "CH", "FI", "CL", "US"]
 LOCAL = os.environ.get("OG_LOCAL")
 TMP = Path(tempfile.mkdtemp())
 NOM = ["disponible", "ocupado", "desconocido", "fuera_servicio"]

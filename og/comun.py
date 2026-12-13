@@ -26,10 +26,11 @@ OCPI = {"AVAILABLE": 0, "CHARGING": 1, "BLOCKED": 1, "RESERVED": 1,
         "UNKNOWN": 2, "OUTOFORDER": 3, "INOPERATIVE": 3}  # PLANNED / REMOVED se omiten
 
 
-def get(url, intentos=4, timeout=300, **kw):
+def get(url, intentos=4, timeout=300, headers=None, **kw):
+    h = {**UA, **(headers or {})}
     for i in range(intentos):
         try:
-            r = requests.get(url, headers=UA, timeout=timeout, **kw)
+            r = requests.get(url, headers=h, timeout=timeout, **kw)
             r.raise_for_status()
             return r
         except Exception:

@@ -10,6 +10,7 @@ Captura automática de las redes públicas de carga de vehículos eléctricos en
 | 🇳🇱 Países Bajos | [NDW · OCPI locations](https://opendata.ndw.nu/) | diario, ~220 mil puntos | cada 10 min | NDW open data |
 | 🇨🇭 Suiza | [BFE · ich-tanke-strom.ch (OICP)](https://opendata.swiss/en/dataset/ladestationen-fuer-elektroautos) | diario, ~20 mil puntos | cada 10 min | opendata.swiss, con cita |
 | 🇫🇮 Finlandia | [Fintraffic · Digitraffic AFIR](https://www.digitraffic.fi/en/road-traffic/afir/) | diario, ~27 mil puntos | cada 10 min | CC BY 4.0 |
+| 🇨🇱 Chile | [cargadorespublicos.cl (Ministerio de Energía y SEC)](https://cargadorespublicos.cl/) | diario, ~1.700 cargadores | cada 10 min | Datos públicos |
 | 🇺🇸 EE. UU. · 🇨🇦 Canadá | [AFDC · Alt Fuel Stations API (DOE/NLR)](https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/) | diario, ~99 mil estaciones (~309 mil puertos) | no publicado | Dominio público |
 
 El catálogo completo de fuentes evaluadas en el mundo, con las que requieren clave o convenio, está en [`FUENTES.md`](FUENTES.md).
