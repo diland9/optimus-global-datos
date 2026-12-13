@@ -1,0 +1,55 @@
+{
+ "pais": "FI",
+ "nombre": "Finlandia",
+ "fuente": "Fintraffic · Digitraffic AFIR",
+ "licencia": "CC BY 4.0 (Fintraffic / digitraffic.fi)",
+ "dinamico": true,
+ "url": "https://www.digitraffic.fi/en/road-traffic/afir/",
+ "estado": {
+  "ts": "2026-12-13 03:48:53",
+  "n_disponible": 22615,
+  "n_ocupado": 2059,
+  "n_desconocido": 699,
+  "n_fuera_servicio": 1521,
+  "total": 26894
+ },
+ "inventario": {
+  "fecha": "2026-12-13",
+  "filas": 26917,
+  "puntos": 26917,
+  "sitios": 4871,
+  "operadores": 62,
+  "con_kw": 26917,
+  "kw_total_mw": 1802.9,
+  "por_corriente": {
+   "AC": 20686,
+   "DC": 6231
+  },
+  "por_rango_kw": {
+   "<22": 7647,
+   "22-49": 13072,
+   "50-149": 1327,
+   ">=150": 4871
+  },
+  "top_operadores": {
+   "Virta Global Finland": 6853,
+   "Plugit Finland Oy": 5040,
+   "eParking": 4232,
+   "ABC": 2961,
+   "K Auto Oy": 2270,
+   "Wolttinen": 699,
+   "Evenli Oy": 694,
+   "Recharge": 640,
+   "Wattery": 575,
+   "Aimo Charge": 512,
+   "Tesla": 442,
+   "Lidl": 366,
+   "St1": 339,
+   "Neste MY Uusiutuva Lataus": 295,
+   "Helen Oy": 206
+  },
+  "paises": {
+   "FI": 26917
+  }
+ }
+}

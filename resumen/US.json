@@ -1,0 +1,49 @@
+{
+ "pais": "US",
+ "nombre": "Estados Unidos y Canadá",
+ "fuente": "AFDC · Alternative Fuel Stations API (DOE/NLR)",
+ "licencia": "Dominio público (U.S. Government)",
+ "dinamico": false,
+ "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/",
+ "inventario": {
+  "fecha": "2026-12-13",
+  "filas": 99350,
+  "puntos": 308650,
+  "sitios": 99350,
+  "operadores": 113,
+  "con_kw": 0,
+  "kw_total_mw": 0.0,
+  "por_corriente": {
+   "AC": 80226,
+   "DC": 17328,
+   "AC+DC": 1796
+  },
+  "por_rango_kw": {
+   "<22": 0,
+   "22-49": 0,
+   "50-149": 0,
+   ">=150": 0
+  },
+  "top_operadores": {
+   "ChargePoint Network": 93968,
+   "Tesla": 44505,
+   "Blink Network": 22380,
+   "Non-Networked": 18273,
+   "Tesla Destination": 16258,
+   "FLO": 12853,
+   "LOOP": 10035,
+   "Circuit électrique": 8323,
+   "Electrify America": 6418,
+   "eVgo Network": 5277,
+   "RED_E": 5141,
+   "VIALYNK": 5141,
+   "EV Connect": 4415,
+   "SWTCH": 4030,
+   "AMPUP": 3667
+  },
+  "paises": {
+   "US": 84905,
+   "CA": 14445
+  }
+ }
+}

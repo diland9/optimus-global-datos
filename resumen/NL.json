@@ -1,0 +1,55 @@
+{
+ "pais": "NL",
+ "nombre": "Países Bajos",
+ "fuente": "NDW · charging_point_locations_ocpi (OCPI 2.2)",
+ "licencia": "NDW open data (docs.ndw.nu/algemeen/data-gebruiksvoorwaarden)",
+ "dinamico": true,
+ "url": "https://opendata.ndw.nu/",
+ "estado": {
+  "ts": "2026-12-13 03:49:36",
+  "n_disponible": 138624,
+  "n_ocupado": 64158,
+  "n_desconocido": 11886,
+  "n_fuera_servicio": 5241,
+  "total": 219909
+ },
+ "inventario": {
+  "fecha": "2026-12-13",
+  "filas": 219921,
+  "puntos": 219921,
+  "sitios": 87942,
+  "operadores": 130,
+  "con_kw": 156809,
+  "kw_total_mw": 3795.8,
+  "por_corriente": {
+   "AC": 212806,
+   "DC": 7115
+  },
+  "por_rango_kw": {
+   "<22": 121914,
+   "22-49": 28905,
+   "50-149": 1239,
+   ">=150": 4750
+  },
+  "top_operadores": {
+   "Vattenfall InCharge": 51017,
+   "Velian": 36155,
+   "TotalEnergies": 23179,
+   "Allego": 18654,
+   "E-Flux by Road": 15093,
+   "50five": 13550,
+   "Qwello Benelux BV": 12944,
+   "Eneco": 8722,
+   "Laadnet": 5855,
+   "Ubitricity": 3702,
+   "Opcharge": 2185,
+   "Pluq": 2054,
+   "Q-Park Netherlands": 2030,
+   "CityCharging B.V.": 1720,
+   "e-VOLTT": 1585
+  },
+  "paises": {
+   "NL": 219921
+  }
+ }
+}

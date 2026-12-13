@@ -1,0 +1,55 @@
+{
+ "pais": "FR",
+ "nombre": "Francia",
+ "fuente": "transport.data.gouv.fr · Base nationale consolidée IRVE",
+ "licencia": "Licence Ouverte 2.0 (Etalab)",
+ "dinamico": true,
+ "url": "https://transport.data.gouv.fr/datasets/685965d0ab901919e14a4a1b",
+ "estado": {
+  "ts": "2026-12-13 03:49:44",
+  "n_disponible": 101089,
+  "n_ocupado": 5501,
+  "n_desconocido": 7408,
+  "n_fuera_servicio": 10810,
+  "total": 124808
+ },
+ "inventario": {
+  "fecha": "2026-12-13",
+  "filas": 182007,
+  "puntos": 182007,
+  "sitios": 54241,
+  "operadores": 328,
+  "con_kw": 182007,
+  "kw_total_mw": 11389.9,
+  "por_corriente": {
+   "AC": 129231,
+   "DC": 52776
+  },
+  "por_rango_kw": {
+   "<22": 45756,
+   "22-49": 88363,
+   "50-149": 15763,
+   ">=150": 32121
+  },
+  "top_operadores": {
+   "Bouygues Energies & Services": 15374,
+   "IZIVIA": 12279,
+   "Freshmile | FR*FR1": 8802,
+   "Power Dot France": 7928,
+   "GROUPE INDIGO": 7803,
+   "TotalEnergies Marketing France": 6462,
+   "EASYCHARGE": 5347,
+   "Lidl France": 5167,
+   "Allego": 5090,
+   "Tesla": 4901,
+   "ENGIE Vianeo": 4273,
+   "50five": 3998,
+   "TotalEnergies Charging Services": 3984,
+   "Citeos Mobilité Electrique Paris - Cogelum IDF": 3830,
+   "DRIVECO Partner Network": 3605
+  },
+  "paises": {
+   "FR": 182007
+  }
+ }
+}
