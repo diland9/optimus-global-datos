@@ -28,7 +28,9 @@ from pathlib import Path
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent
-PAISES = ["FR", "NL", "CH", "FI", "CL", "US"]
+PAISES = ["FR", "NL", "CH", "FI", "CL", "DE", "US"]
+# Alemania tarda ~6 min en estados: tiene su propio workflow cada 30 min (estados-de.yml)
+PAISES_ESTADOS = ["FR", "NL", "CH", "FI", "CL"]
 LOCAL = os.environ.get("OG_LOCAL")
 TMP = Path(tempfile.mkdtemp())
 NOM = ["disponible", "ocupado", "desconocido", "fuera_servicio"]
@@ -132,7 +134,7 @@ def estados(p):
 
 if __name__ == "__main__":
     modo = sys.argv[1]
-    paises = [x.upper() for x in sys.argv[2:]] or PAISES
+    paises = [x.upper() for x in sys.argv[2:]] or (PAISES if modo == "estatico" else PAISES_ESTADOS)
     fallos = 0
     for p in paises:
         try:

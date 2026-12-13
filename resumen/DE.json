@@ -1,0 +1,56 @@
+{
+ "pais": "DE",
+ "nombre": "Alemania",
+ "fuente": "MobiData BW · OCPDB (BNetzA + flujos AFIR de Mobilithek)",
+ "licencia": "CC BY 4.0 (BNetzA) / CC0 o CC BY 4.0 según operador",
+ "dinamico": true,
+ "url": "https://mobidata-bw.de/dataset/e-ladesaulen",
+ "estado": {
+  "ts": "2026-12-13 23:22:13",
+  "n_disponible": 116399,
+  "n_ocupado": 14819,
+  "n_desconocido": 3484,
+  "n_fuera_servicio": 10439,
+  "total": 145141
+ },
+ "inventario": {
+  "fecha": "2026-12-13",
+  "filas": 279379,
+  "puntos": 279379,
+  "sitios": 99738,
+  "operadores": 11928,
+  "con_kw": 279373,
+  "kw_total_mw": 18207.9,
+  "por_corriente": {
+   "AC": 210057,
+   "DC": 69319,
+   "sin dato": 3
+  },
+  "por_rango_kw": {
+   "<22": 56869,
+   "22-49": 155362,
+   "50-149": 17192,
+   ">=150": 49950
+  },
+  "top_operadores": {
+   "ENBW": 11919,
+   "Ladenetz": 11681,
+   "ChargePoint": 9406,
+   "reev GmbH": 7607,
+   "Tesla, Inc.": 4033,
+   "Aral pulse": 3975,
+   "SWM Versorgungs GmbH": 3654,
+   "DE*EWE": 3220,
+   "BP Europa SE": 3208,
+   "Wirelane Public 1 GmbH": 3079,
+   "N-ERGIE Aktiengesellschaft": 2965,
+   "Shell Recharge": 2574,
+   "Lidl": 2540,
+   "Hamburger Energiewerke Mobil GmbH": 2522,
+   "E.ON Drive Germany GmbH": 2521
+  },
+  "paises": {
+   "DE": 279379
+  }
+ }
+}
