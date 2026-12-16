@@ -22,14 +22,14 @@ import subprocess
 import sys
 import tempfile
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parent
 PAISES = ["FR", "NL", "CH", "FI", "CL", "DE", "US"]
-# Alemania tarda ~6 min en estados: tiene su propio workflow cada 30 min (estados-de.yml)
+# Alemania tiene su propio workflow (estados-de.yml): su API limita las consultas masivas
 PAISES_ESTADOS = ["FR", "NL", "CH", "FI", "CL"]
 LOCAL = os.environ.get("OG_LOCAL")
 TMP = Path(tempfile.mkdtemp())
@@ -99,11 +99,28 @@ def estatico(p):
 
 
 # ------------------------------------------------------------ estados
+def estado_previo(p):
+    """Último estado guardado de cada punto (archivo de hoy o, si aún no existe, el de ayer) y su hora UTC."""
+    hoy = datetime.now(timezone.utc)
+    for f in (hoy, hoy - timedelta(days=1)):
+        fecha = f.strftime("%Y-%m-%d")
+        ruta = bajar(f"{p}_estados_{fecha}.parquet", fecha)
+        if ruta:
+            h = pd.read_parquet(ruta)
+            if len(h):
+                ult = h.drop_duplicates("evse_id", keep="last").set_index("evse_id").estado
+                return ult, pd.Timestamp(h.ts.max()).tz_localize("UTC").to_pydatetime()
+    return None, None
+
+
 def estados(p):
     m = modulo(p)
     if not m.INFO.get("dinamico"):
         return "sin estado dinámico"
-    s = m.estados()
+    if getattr(m, "INCREMENTAL", False):
+        s = m.estados(*estado_previo(p))
+    else:
+        s = m.estados()
     now = datetime.now(timezone.utc)
     ts, hoy = now.strftime("%Y-%m-%d %H:%M:%S"), now.strftime("%Y-%m-%d")
     nuevo = pd.DataFrame({"ts": ts, "evse_id": s.index.astype(str), "estado": s.values.astype("int8")})
