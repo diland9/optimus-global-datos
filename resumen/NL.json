@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://opendata.ndw.nu/",
  "estado": {
-  "ts": "2026-12-16 21:00:34",
-  "n_disponible": 134781,
-  "n_ocupado": 71517,
-  "n_desconocido": 12304,
-  "n_fuera_servicio": 4960,
-  "total": 223562
+  "ts": "2026-12-18 02:00:14",
+  "n_disponible": 132140,
+  "n_ocupado": 73784,
+  "n_desconocido": 13040,
+  "n_fuera_servicio": 4875,
+  "total": 223839
  },
  "inventario": {
   "fecha": "2026-12-13",

@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://www.digitraffic.fi/en/road-traffic/afir/",
  "estado": {
-  "ts": "2026-12-16 21:00:46",
-  "n_disponible": 22559,
-  "n_ocupado": 2366,
-  "n_desconocido": 615,
-  "n_fuera_servicio": 1442,
-  "total": 26982
+  "ts": "2026-12-18 02:00:22",
+  "n_disponible": 22790,
+  "n_ocupado": 2102,
+  "n_desconocido": 665,
+  "n_fuera_servicio": 1408,
+  "total": 26965
  },
  "inventario": {
   "fecha": "2026-12-13",
