@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://opendata.swiss/en/dataset/ladestationen-fuer-elektroautos",
  "estado": {
-  "ts": "2026-12-18 02:00:18",
-  "n_disponible": 13820,
-  "n_ocupado": 2950,
-  "n_desconocido": 1797,
-  "n_fuera_servicio": 1105,
-  "total": 19672
+  "ts": "2026-12-18 08:01:00",
+  "n_disponible": 0,
+  "n_ocupado": 0,
+  "n_desconocido": 0,
+  "n_fuera_servicio": 0,
+  "total": 0
  },
  "inventario": {
   "fecha": "2026-12-13",
