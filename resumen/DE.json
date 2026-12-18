@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://mobidata-bw.de/dataset/e-ladesaulen",
  "estado": {
-  "ts": "2026-12-18 17:09:30",
-  "n_disponible": 107952,
-  "n_ocupado": 26949,
-  "n_desconocido": 3759,
-  "n_fuera_servicio": 8030,
-  "total": 146690
+  "ts": "2026-12-18 21:12:38",
+  "n_disponible": 114000,
+  "n_ocupado": 19773,
+  "n_desconocido": 3511,
+  "n_fuera_servicio": 9523,
+  "total": 146807
  },
  "inventario": {
   "fecha": "2026-12-13",
