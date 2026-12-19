@@ -14,43 +14,43 @@
   "total": 146807
  },
  "inventario": {
-  "fecha": "2026-12-13",
-  "filas": 279379,
-  "puntos": 279379,
-  "sitios": 99738,
-  "operadores": 11928,
-  "con_kw": 279373,
-  "kw_total_mw": 18207.9,
+  "fecha": "2026-12-19",
+  "filas": 283725,
+  "puntos": 283725,
+  "sitios": 102701,
+  "operadores": 11858,
+  "con_kw": 283719,
+  "kw_total_mw": 18474.6,
   "por_corriente": {
-   "AC": 210057,
-   "DC": 69319,
+   "AC": 213670,
+   "DC": 70052,
    "sin dato": 3
   },
   "por_rango_kw": {
-   "<22": 56869,
-   "22-49": 155362,
-   "50-149": 17192,
-   ">=150": 49950
+   "<22": 57127,
+   "22-49": 158726,
+   "50-149": 17309,
+   ">=150": 50557
   },
   "top_operadores": {
-   "ENBW": 11919,
-   "Ladenetz": 11681,
-   "ChargePoint": 9406,
-   "reev GmbH": 7607,
+   "Ladenetz": 12418,
+   "ENBW": 12040,
+   "ChargePoint": 9347,
+   "reev GmbH": 7574,
    "Tesla, Inc.": 4033,
-   "Aral pulse": 3975,
-   "SWM Versorgungs GmbH": 3654,
-   "DE*EWE": 3220,
+   "Aral pulse": 3978,
+   "SWM Versorgungs GmbH": 3660,
+   "DE*EWE": 3232,
    "BP Europa SE": 3208,
    "Wirelane Public 1 GmbH": 3079,
-   "N-ERGIE Aktiengesellschaft": 2965,
-   "Shell Recharge": 2574,
-   "Lidl": 2540,
-   "Hamburger Energiewerke Mobil GmbH": 2522,
-   "E.ON Drive Germany GmbH": 2521
+   "N-ERGIE Aktiengesellschaft": 2959,
+   "Shell Recharge": 2590,
+   "Lidl": 2546,
+   "E.ON Drive Germany GmbH": 2530,
+   "Hamburger Energiewerke Mobil GmbH": 2522
   },
   "paises": {
-   "DE": 279379
+   "DE": 283725
   }
  }
 }

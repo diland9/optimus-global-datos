@@ -14,40 +14,41 @@
   "total": 1685
  },
  "inventario": {
-  "fecha": "2026-12-13",
-  "filas": 1683,
-  "puntos": 1683,
-  "sitios": 696,
-  "operadores": 12,
-  "con_kw": 1683,
-  "kw_total_mw": 72.3,
+  "fecha": "2026-12-19",
+  "filas": 1686,
+  "puntos": 1686,
+  "sitios": 698,
+  "operadores": 13,
+  "con_kw": 1686,
+  "kw_total_mw": 72.9,
   "por_corriente": {
-   "AC": 1288,
-   "DC": 367,
+   "AC": 1287,
+   "DC": 371,
    "sin dato": 28
   },
   "por_rango_kw": {
-   "<22": 940,
+   "<22": 941,
    "22-49": 366,
-   "50-149": 232,
-   ">=150": 145
+   "50-149": 230,
+   ">=150": 149
   },
   "top_operadores": {
    "ENEL X": 668,
    "COMPANIA DE PETROLEOS COPEC": 659,
-   "Sin Operador Informado": 202,
+   "Sin Operador Informado": 204,
    "Enerlink Chile SpA": 92,
    "CHASS SPA": 38,
    "CHILQUINTA": 10,
-   "TE MOBILITY": 3,
    "EMPRESA NACIONAL DE ENERGIA EN": 3,
    "nmaes99 prueba prod patre99 matre99": 3,
+   "TE MOBILITY": 3,
    "EDELMAG S.A.": 2,
    "ESTACIONAMIENTOS MANUEL MONTT SOCIEDAD CONCESIONARIA S.A.": 2,
-   "Empresa Eléctrica de Casablanca S.A": 1
+   "Empresa Eléctrica de Casablanca S.A": 1,
+   "Tesla Chile SpA": 1
   },
   "paises": {
-   "CL": 1683
+   "CL": 1686
   }
  }
 }

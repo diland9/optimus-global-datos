@@ -14,43 +14,21 @@
   "total": 0
  },
  "inventario": {
-  "fecha": "2026-12-13",
-  "filas": 19668,
-  "puntos": 19668,
-  "sitios": 13358,
-  "operadores": 40,
-  "con_kw": 18511,
-  "kw_total_mw": 1060.8,
-  "por_corriente": {
-   "AC": 14282,
-   "DC": 4898,
-   "sin dato": 488
-  },
+  "fecha": "2026-12-19",
+  "filas": 0,
+  "puntos": 0,
+  "sitios": 0,
+  "operadores": 0,
+  "con_kw": 0,
+  "kw_total_mw": 0.0,
+  "por_corriente": {},
   "por_rango_kw": {
-   "<22": 2829,
-   "22-49": 11018,
-   "50-149": 2235,
-   ">=150": 2429
+   "<22": 0,
+   "22-49": 0,
+   "50-149": 0,
+   ">=150": 0
   },
-  "top_operadores": {
-   "eCarUp": 6569,
-   "swisscharge.ch AG": 2450,
-   "Move": 2059,
-   "Energie 360 Grad AG": 1951,
-   "Shell Recharge": 1156,
-   "M-Charge": 1124,
-   "AVIA VOLT Suisse AG": 600,
-   "IWB Industrielle Werke Basel": 499,
-   "Tesla": 444,
-   "Elektrizitätswerk der Stadt Zürich": 424,
-   "Eponet AG": 409,
-   "Saascharge": 259,
-   "Power Up": 244,
-   "Partino Mobile Energie AG": 221,
-   "Plenitude On The Road": 201
-  },
-  "paises": {
-   "CH": 19668
-  }
+  "top_operadores": {},
+  "paises": {}
  }
 }
