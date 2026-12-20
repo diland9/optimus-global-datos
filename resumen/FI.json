@@ -14,26 +14,26 @@
   "total": 29853
  },
  "inventario": {
-  "fecha": "2026-12-19",
-  "filas": 30100,
-  "puntos": 30100,
-  "sitios": 5036,
+  "fecha": "2026-12-20",
+  "filas": 30766,
+  "puntos": 30766,
+  "sitios": 5091,
   "operadores": 69,
-  "con_kw": 30100,
-  "kw_total_mw": 1833.9,
+  "con_kw": 30766,
+  "kw_total_mw": 1836.9,
   "por_corriente": {
-   "AC": 23825,
+   "AC": 24491,
    "DC": 6275
   },
   "por_rango_kw": {
-   "<22": 10557,
-   "22-49": 13301,
+   "<22": 11194,
+   "22-49": 13330,
    "50-149": 1323,
    ">=150": 4919
   },
   "top_operadores": {
-   "eParking": 7379,
-   "Virta Global Finland": 5965,
+   "eParking": 8041,
+   "Virta Global Finland": 5969,
    "Plugit Finland Oy": 5581,
    "ABC": 2977,
    "K Auto Oy": 2276,
@@ -49,7 +49,7 @@
    "Helen Oy": 206
   },
   "paises": {
-   "FI": 30100
+   "FI": 30766
   }
  }
 }

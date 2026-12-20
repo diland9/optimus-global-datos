@@ -14,32 +14,32 @@
   "total": 201493
  },
  "inventario": {
-  "fecha": "2026-12-19",
-  "filas": 201583,
-  "puntos": 201583,
-  "sitios": 80773,
+  "fecha": "2026-12-20",
+  "filas": 201686,
+  "puntos": 201686,
+  "sitios": 80822,
   "operadores": 131,
-  "con_kw": 147172,
-  "kw_total_mw": 3606.7,
+  "con_kw": 147283,
+  "kw_total_mw": 3605.2,
   "por_corriente": {
-   "AC": 194455,
-   "DC": 7128
+   "AC": 194554,
+   "DC": 7132
   },
   "por_rango_kw": {
-   "<22": 112809,
-   "22-49": 28406,
+   "<22": 112918,
+   "22-49": 28414,
    "50-149": 1234,
-   ">=150": 4722
+   ">=150": 4716
   },
   "top_operadores": {
-   "Vattenfall InCharge": 51264,
-   "Velian": 24869,
-   "TotalEnergies": 23413,
-   "Allego": 18659,
-   "E-Flux by Road": 15153,
+   "Vattenfall InCharge": 51274,
+   "Velian": 24964,
+   "TotalEnergies": 23409,
+   "Allego": 18646,
+   "E-Flux by Road": 15157,
    "Qwello Benelux BV": 12960,
-   "Eneco": 8776,
-   "Laadnet": 5842,
+   "Eneco": 8777,
+   "Laadnet": 5844,
    "Ubitricity": 3702,
    "Ecotap": 3190,
    "50five": 2671,
@@ -49,7 +49,7 @@
    "CityCharging B.V.": 1714
   },
   "paises": {
-   "NL": 201583
+   "NL": 201686
   }
  }
 }
