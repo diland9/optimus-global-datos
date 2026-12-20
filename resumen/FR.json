@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://transport.data.gouv.fr/datasets/685965d0ab901919e14a4a1b",
  "estado": {
-  "ts": "2026-12-19 02:02:04",
-  "n_disponible": 97398,
-  "n_ocupado": 9517,
-  "n_desconocido": 7561,
-  "n_fuera_servicio": 10749,
-  "total": 125225
+  "ts": "2026-12-20 19:04:26",
+  "n_disponible": 90666,
+  "n_ocupado": 15336,
+  "n_desconocido": 7996,
+  "n_fuera_servicio": 11306,
+  "total": 125304
  },
  "inventario": {
   "fecha": "2026-12-20",
