@@ -14,29 +14,29 @@
   "total": 125304
  },
  "inventario": {
-  "fecha": "2026-12-20",
-  "filas": 182249,
-  "puntos": 182249,
-  "sitios": 54360,
+  "fecha": "2026-12-22",
+  "filas": 182294,
+  "puntos": 182294,
+  "sitios": 54367,
   "operadores": 329,
-  "con_kw": 182249,
-  "kw_total_mw": 11409.5,
+  "con_kw": 182294,
+  "kw_total_mw": 11410.7,
   "por_corriente": {
-   "AC": 129547,
-   "DC": 52702
+   "AC": 129588,
+   "DC": 52706
   },
   "por_rango_kw": {
-   "<22": 46046,
-   "22-49": 88298,
+   "<22": 46083,
+   "22-49": 88302,
    "50-149": 15764,
-   ">=150": 32137
+   ">=150": 32141
   },
   "top_operadores": {
    "Bouygues Energies & Services": 15374,
-   "IZIVIA": 12306,
+   "IZIVIA": 12314,
    "Freshmile | FR*FR1": 8669,
    "Power Dot France": 7928,
-   "GROUPE INDIGO": 7839,
+   "GROUPE INDIGO": 7873,
    "TotalEnergies Marketing France": 6464,
    "EASYCHARGE": 5352,
    "Lidl France": 5167,
@@ -49,7 +49,7 @@
    "DRIVECO Partner Network": 3605
   },
   "paises": {
-   "FR": 182249
+   "FR": 182294
   }
  }
 }

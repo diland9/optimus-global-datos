@@ -14,42 +14,42 @@
   "total": 30736
  },
  "inventario": {
-  "fecha": "2026-12-20",
-  "filas": 30766,
-  "puntos": 30766,
-  "sitios": 5091,
-  "operadores": 69,
-  "con_kw": 30766,
-  "kw_total_mw": 1836.9,
+  "fecha": "2026-12-22",
+  "filas": 33133,
+  "puntos": 33133,
+  "sitios": 5375,
+  "operadores": 329,
+  "con_kw": 33133,
+  "kw_total_mw": 1855.4,
   "por_corriente": {
-   "AC": 24491,
-   "DC": 6275
+   "AC": 26849,
+   "DC": 6284
   },
   "por_rango_kw": {
-   "<22": 11194,
-   "22-49": 13330,
+   "<22": 13291,
+   "22-49": 13582,
    "50-149": 1323,
-   ">=150": 4919
+   ">=150": 4937
   },
   "top_operadores": {
-   "eParking": 8041,
-   "Virta Global Finland": 5969,
+   "eParking": 10419,
    "Plugit Finland Oy": 5581,
-   "ABC": 2977,
+   "ABC": 2963,
    "K Auto Oy": 2276,
-   "Wolttinen": 716,
-   "Evenli Oy": 694,
+   "Evenli Oy": 1349,
+   "Nero Lataus": 958,
+   "Wolttinen": 720,
    "Recharge": 640,
    "Wattery": 564,
    "Aimo Charge": 525,
    "Tesla": 466,
+   "Finavia": 461,
    "Lidl": 366,
    "St1": 339,
-   "Neste MY Uusiutuva Lataus": 295,
-   "Helen Oy": 206
+   "Neste MY Uusiutuva Lataus": 301
   },
   "paises": {
-   "FI": 30766
+   "FI": 33133
   }
  }
 }

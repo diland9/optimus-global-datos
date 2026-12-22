@@ -14,28 +14,28 @@
   "total": 1686
  },
  "inventario": {
-  "fecha": "2026-12-20",
-  "filas": 1686,
-  "puntos": 1686,
-  "sitios": 698,
+  "fecha": "2026-12-22",
+  "filas": 1702,
+  "puntos": 1702,
+  "sitios": 700,
   "operadores": 13,
-  "con_kw": 1686,
-  "kw_total_mw": 72.9,
+  "con_kw": 1702,
+  "kw_total_mw": 73.6,
   "por_corriente": {
-   "AC": 1287,
-   "DC": 371,
+   "AC": 1297,
+   "DC": 377,
    "sin dato": 28
   },
   "por_rango_kw": {
-   "<22": 941,
-   "22-49": 366,
-   "50-149": 230,
-   ">=150": 149
+   "<22": 955,
+   "22-49": 368,
+   "50-149": 226,
+   ">=150": 153
   },
   "top_operadores": {
    "ENEL X": 668,
-   "COMPANIA DE PETROLEOS COPEC": 659,
-   "Sin Operador Informado": 204,
+   "COPEC VOLTEX": 659,
+   "Sin Operador Informado": 220,
    "Enerlink Chile SpA": 92,
    "CHASS SPA": 38,
    "CHILQUINTA": 10,
@@ -48,7 +48,7 @@
    "Tesla Chile SpA": 1
   },
   "paises": {
-   "CL": 1686
+   "CL": 1702
   }
  }
 }
