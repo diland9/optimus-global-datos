@@ -14,42 +14,42 @@
   "total": 125304
  },
  "inventario": {
-  "fecha": "2026-12-22",
-  "filas": 182294,
-  "puntos": 182294,
-  "sitios": 54367,
-  "operadores": 329,
-  "con_kw": 182294,
-  "kw_total_mw": 11410.7,
+  "fecha": "2026-12-25",
+  "filas": 184647,
+  "puntos": 184647,
+  "sitios": 54658,
+  "operadores": 325,
+  "con_kw": 184647,
+  "kw_total_mw": 11680.8,
   "por_corriente": {
-   "AC": 129588,
-   "DC": 52706
+   "AC": 131060,
+   "DC": 53587
   },
   "por_rango_kw": {
-   "<22": 46083,
-   "22-49": 88302,
-   "50-149": 15764,
-   ">=150": 32141
+   "<22": 46221,
+   "22-49": 89677,
+   "50-149": 15890,
+   ">=150": 32855
   },
   "top_operadores": {
-   "Bouygues Energies & Services": 15374,
-   "IZIVIA": 12314,
+   "Bouygues Energies & Services": 15587,
+   "IZIVIA": 12346,
    "Freshmile | FR*FR1": 8669,
-   "Power Dot France": 7928,
-   "GROUPE INDIGO": 7873,
-   "TotalEnergies Marketing France": 6464,
-   "EASYCHARGE": 5352,
-   "Lidl France": 5167,
-   "Allego": 5090,
-   "Tesla": 4901,
-   "ENGIE Vianeo": 4273,
-   "TotalEnergies Charging Services": 3984,
-   "50five": 3947,
+   "Power Dot France": 7975,
+   "GROUPE INDIGO": 7849,
+   "TotalEnergies Marketing France": 6566,
+   "EASYCHARGE": 5467,
+   "Lidl France": 5171,
+   "Allego": 5160,
+   "Tesla": 4953,
+   "ENGIE Vianeo": 4311,
+   "TotalEnergies Charging Services": 3986,
+   "50five": 3944,
    "Citeos Mobilité Electrique Paris - Cogelum IDF": 3830,
    "DRIVECO Partner Network": 3605
   },
   "paises": {
-   "FR": 182294
+   "FR": 184647
   }
  }
 }

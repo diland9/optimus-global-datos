@@ -14,42 +14,42 @@
   "total": 201678
  },
  "inventario": {
-  "fecha": "2026-12-22",
-  "filas": 202804,
-  "puntos": 202804,
-  "sitios": 80982,
+  "fecha": "2026-12-25",
+  "filas": 189855,
+  "puntos": 189855,
+  "sitios": 74488,
   "operadores": 131,
-  "con_kw": 147998,
-  "kw_total_mw": 3677.4,
+  "con_kw": 155470,
+  "kw_total_mw": 3840.0,
   "por_corriente": {
-   "AC": 195231,
-   "DC": 7573
+   "AC": 182235,
+   "DC": 7620
   },
   "por_rango_kw": {
-   "<22": 113216,
-   "22-49": 28380,
-   "50-149": 1336,
-   ">=150": 5065
+   "<22": 120290,
+   "22-49": 28753,
+   "50-149": 1341,
+   ">=150": 5085
   },
   "top_operadores": {
-   "Vattenfall InCharge": 51220,
-   "Velian": 25239,
-   "TotalEnergies": 23409,
-   "Allego": 18652,
-   "E-Flux by Road": 15158,
+   "Vattenfall InCharge": 51313,
+   "TotalEnergies": 23483,
+   "Allego": 18676,
+   "E-Flux by Road": 15172,
    "Qwello Benelux BV": 12958,
-   "Eneco": 8774,
-   "Laadnet": 5842,
+   "Velian": 12087,
+   "Eneco": 8761,
+   "Laadnet": 5833,
    "Ubitricity": 3702,
    "Ecotap": 3190,
-   "50five": 2671,
-   "Opcharge": 2189,
+   "50five": 2672,
+   "Opcharge": 2191,
    "Pluq": 2054,
    "Q-Park Netherlands": 2030,
    "CityCharging B.V.": 1714
   },
   "paises": {
-   "NL": 202804
+   "NL": 189855
   }
  }
 }

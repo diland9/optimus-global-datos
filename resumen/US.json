@@ -6,17 +6,17 @@
  "dinamico": false,
  "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/",
  "inventario": {
-  "fecha": "2026-12-22",
-  "filas": 99422,
-  "puntos": 308858,
-  "sitios": 99422,
+  "fecha": "2026-12-25",
+  "filas": 99531,
+  "puntos": 309213,
+  "sitios": 99531,
   "operadores": 113,
   "con_kw": 0,
   "kw_total_mw": 0.0,
   "por_corriente": {
-   "AC": 80258,
-   "DC": 17366,
-   "AC+DC": 1798
+   "AC": 80348,
+   "DC": 17389,
+   "AC+DC": 1794
   },
   "por_rango_kw": {
    "<22": 0,
@@ -25,25 +25,25 @@
    ">=150": 0
   },
   "top_operadores": {
-   "ChargePoint Network": 94311,
+   "ChargePoint Network": 94410,
    "Tesla": 44604,
-   "Blink Network": 22342,
-   "Non-Networked": 17888,
+   "Blink Network": 22408,
+   "Non-Networked": 17900,
    "Tesla Destination": 16329,
-   "FLO": 12888,
+   "FLO": 12882,
    "LOOP": 10035,
-   "Circuit électrique": 8351,
-   "Electrify America": 6459,
-   "eVgo Network": 5366,
-   "RED_E": 5156,
-   "VIALYNK": 5108,
-   "EV Connect": 4437,
+   "Circuit électrique": 8373,
+   "Electrify America": 6498,
+   "eVgo Network": 5394,
+   "VIALYNK": 5118,
+   "RED_E": 5115,
+   "EV Connect": 4390,
    "SWTCH": 4030,
    "AMPUP": 3663
   },
   "paises": {
-   "US": 84960,
-   "CA": 14462
+   "US": 85059,
+   "CA": 14472
   }
  }
 }
