@@ -6,12 +6,12 @@
  "dinamico": true,
  "url": "https://cargadorespublicos.cl/",
  "estado": {
-  "ts": "2026-12-20 19:05:03",
-  "n_disponible": 619,
-  "n_ocupado": 81,
-  "n_desconocido": 639,
-  "n_fuera_servicio": 347,
-  "total": 1686
+  "ts": "2026-12-26 19:01:00",
+  "n_disponible": 631,
+  "n_ocupado": 78,
+  "n_desconocido": 647,
+  "n_fuera_servicio": 346,
+  "total": 1702
  },
  "inventario": {
   "fecha": "2026-12-25",
